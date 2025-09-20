@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GarageMVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8bd82d264b5a7a62cb20a359735c2ea866102196")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86e7ef14fb1804fd0fd4f551501cc30c78141afd")]
 [assembly: System.Reflection.AssemblyProductAttribute("GarageMVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GarageMVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
